@@ -1,0 +1,1331 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Investigación botánica, química y etnobotánica del pestón, Brickellia veronicifolia.">
+<title>Pestón</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+ --purple:#51356f;
+ --purple2:#76558f;
+ --lavender:#b9a1cc;
+ --light:#eee5f3;
+ --pale:#f8f4fa;
+ --dark:#292132;
+ --green:#65775c;
+ --white:#fff;
+ --gold:#c6a66b;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+
+body{
+ font-family:'DM Sans',sans-serif;
+ background:var(--pale);
+ color:var(--dark);
+ line-height:1.75;
+}
+
+header{
+ background:#352344;
+ color:white;
+ padding:17px 6%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:20px;
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+
+.logo{
+ font-family:'Playfair Display',serif;
+ font-size:27px;
+ letter-spacing:2px;
+}
+
+nav{display:flex;gap:15px;flex-wrap:wrap}
+
+nav a{
+ color:#eee3f5;
+ text-decoration:none;
+ font-size:12px;
+}
+
+nav a:hover{color:#d5b6ec}
+
+.hero{
+ min-height:590px;
+ background:
+ linear-gradient(90deg,#281a36ed,#432d56a0,#281a3670),
+ url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=1800')
+ center/cover;
+ display:flex;
+ align-items:center;
+ padding:8%;
+ color:white;
+}
+
+.hero-content{max-width:800px}
+
+.hero h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(65px,11vw,115px);
+ line-height:1.1;
+ letter-spacing:4px;
+}
+
+.hero h2{
+ font-size:19px;
+ color:#dfc9ee;
+ font-weight:400;
+ margin:15px 0;
+}
+
+.hero p{font-size:17px;max-width:650px}
+
+.hero a{
+ display:inline-block;
+ background:#d6c0e5;
+ color:#392448;
+ text-decoration:none;
+ padding:13px 26px;
+ border-radius:30px;
+ margin-top:25px;
+ font-weight:700;
+}
+
+section{padding:75px 8%;scroll-margin-top:90px}
+
+.title{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(30px,4vw,43px);
+ color:var(--purple);
+ margin-bottom:12px;
+}
+
+.center{text-align:center}
+
+.description{
+ max-width:850px;
+ margin:0 auto 35px;
+ color:#6c6173;
+}
+
+.line{
+ width:65px;
+ height:4px;
+ background:var(--gold);
+ margin:17px 0 30px;
+ border-radius:10px;
+}
+
+.center .line{margin:17px auto 30px}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:23px;
+}
+
+.card{
+ background:white;
+ padding:25px;
+ border-radius:17px;
+ box-shadow:0 5px 22px #39244812;
+ border:1px solid #eee5f3;
+}
+
+.card h3{color:var(--purple);margin-bottom:10px}
+
+.card img{
+ width:100%;
+ height:200px;
+ object-fit:cover;
+ border-radius:12px;
+ margin-bottom:15px;
+}
+
+.card p{font-size:14px}
+
+.soft{background:#eee5f3}
+
+.dark-section{
+ background:#392747;
+ color:white;
+}
+
+.dark-section .title{color:#e1c9ef}
+.dark-section .description{color:#e0d4e8}
+
+.dark-section .card{color:var(--dark)}
+
+.tag{
+ display:inline-block;
+ padding:5px 12px;
+ border-radius:20px;
+ background:#eee5f3;
+ color:#65457d;
+ font-size:12px;
+ margin-bottom:10px;
+}
+
+.box{
+ padding:27px;
+ border-radius:15px;
+ background:white;
+ border-left:5px solid var(--purple2);
+ margin:22px 0;
+}
+
+.warning{
+ background:#fff2e5;
+ border-left:5px solid #c28a4e;
+ padding:23px;
+ border-radius:10px;
+ margin:25px 0;
+}
+
+.note{
+ background:#e9e4ef;
+ border-left:5px solid #816399;
+ padding:22px;
+ border-radius:10px;
+ margin:20px 0;
+}
+
+.table-wrap{overflow-x:auto}
+
+table{
+ width:100%;
+ border-collapse:collapse;
+ background:white;
+ border-radius:12px;
+ overflow:hidden;
+}
+
+th{
+ background:#51356f;
+ color:white;
+ padding:15px;
+ text-align:left;
+}
+
+td{padding:14px;border-bottom:1px solid #e8dfed;font-size:14px}
+
+tr:hover td{background:#f5eff8}
+
+.stat{
+ background:#51356f;
+ color:white;
+ padding:25px;
+ text-align:center;
+ border-radius:15px;
+}
+
+.stat strong{
+ font-family:'Playfair Display',serif;
+ display:block;
+ font-size:38px;
+}
+
+.stat span{font-size:13px}
+
+.gallery img{
+ width:100%;
+ height:250px;
+ object-fit:cover;
+ border-radius:15px;
+}
+
+.gallery figure{margin:0}
+.gallery figcaption{font-size:12px;color:#75667e;margin-top:8px}
+
+.faq{
+ background:white;
+ border-radius:12px;
+ margin:12px 0;
+ overflow:hidden;
+}
+
+.faq button{
+ width:100%;
+ padding:19px;
+ text-align:left;
+ background:white;
+ border:0;
+ color:var(--purple);
+ font-weight:700;
+ font-size:15px;
+ cursor:pointer;
+}
+
+.answer{
+ display:none;
+ padding:0 20px 20px;
+ font-size:14px;
+}
+
+.faq.active .answer{display:block}
+
+input[type=search]{
+ padding:14px;
+ width:100%;
+ border:1px solid #c9b8d4;
+ border-radius:12px;
+ font-size:15px;
+ margin-bottom:25px;
+}
+
+.source{
+ padding:18px;
+ background:white;
+ border-radius:12px;
+ margin-bottom:12px;
+}
+
+.source a{color:#76558f;font-weight:700}
+
+footer{
+ background:#292132;
+ color:white;
+ padding:45px 8%;
+ text-align:center;
+}
+
+footer p{font-size:13px;color:#d5c9df}
+
+.small{font-size:12px;color:#7d7084}
+
+@media(max-width:750px){
+ header{position:relative;flex-direction:column}
+ nav{justify-content:center}
+ .hero{min-height:500px}
+ section{padding:55px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">P E S T Ó N</div>
+ <nav>
+  <a href="#concepto">Concepto</a>
+  <a href="#identificacion">Identificación</a>
+  <a href="#botanica">Botánica</a>
+  <a href="#quimica">Química</a>
+  <a href="#usos">Usos</a>
+  <a href="#preparaciones">Preparaciones</a>
+  <a href="#precauciones">Precauciones</a>
+  <a href="#cuestionario">Cuestionario</a>
+  <a href="#fuentes">Fuentes</a>
+ </nav>
+</header>
+
+<!-- PORTADA -->
+
+<div class="hero">
+ <div class="hero-content">
+  <span class="tag">INVESTIGACIÓN BOTÁNICA Y ETNOBOTÁNICA</span>
+  <h1>PESTÓN</h1>
+  <h2>Brickellia veronicifolia (Kunth) A.Gray</h2>
+  <p>
+   Una investigación sobre la identidad botánica,
+   los conocimientos medicinales tradicionales,
+   la composición química y la importancia de
+   esta especie vegetal en Santiago Yeche.
+  </p>
+  <a href="#concepto">Explorar investigación ↓</a>
+ </div>
+</div>
+
+<!-- CONCEPTO -->
+
+<section id="concepto">
+ <div class="center">
+  <h2 class="title">Concepto</h2>
+  <div class="line"></div>
+  <p class="description">
+   El pestón es el nombre común utilizado en el contexto
+   de nuestra investigación comunitaria para referirse
+   a una planta identificada como Brickellia veronicifolia.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <span class="tag">01 · IDENTIDAD</span>
+   <h3>¿Qué es el pestón?</h3>
+   <p>
+    Es una especie vegetal perteneciente a la familia
+    Asteraceae. Su estudio permite relacionar la
+    biodiversidad mexicana con los conocimientos
+    tradicionales sobre plantas medicinales.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">02 · CULTURA</span>
+   <h3>Importancia tradicional</h3>
+   <p>
+    En Santiago Yeche, el pestón forma parte del
+    conocimiento comunitario relacionado con
+    el uso de plantas para atender molestias
+    digestivas y otros malestares.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">03 · CIENCIA</span>
+   <h3>¿Por qué investigarlo?</h3>
+   <p>
+    Permite conocer su clasificación, características,
+    compuestos químicos y los límites de la evidencia
+    científica disponible sobre sus usos medicinales.
+   </p>
+  </div>
+ </div>
+
+ <div class="note">
+  <strong>Objetivo de investigación:</strong>
+  documentar la identidad del pestón, reconocer sus
+  usos tradicionales, estudiar los compuestos vegetales
+  relacionados con la especie y distinguir los saberes
+  comunitarios de los resultados científicos comprobados.
+ </div>
+</section>
+
+<!-- FICHA BOTÁNICA -->
+
+<section class="soft" id="identificacion">
+ <div class="center">
+  <h2 class="title">Ficha de identificación</h2>
+  <div class="line"></div>
+  <p class="description">
+   Datos generales para reconocer y clasificar
+   científicamente la especie estudiada.
+  </p>
+ </div>
+
+ <div class="table-wrap">
+ <table>
+  <tr><th>Característica</th><th>Información</th></tr>
+  <tr><td>Nombre común</td><td>Pestón, peistón o peisto.</td></tr>
+  <tr><td>Nombre científico</td><td><i>Brickellia veronicifolia</i> (Kunth) A.Gray.</td></tr>
+  <tr><td>Reino</td><td>Plantae.</td></tr>
+  <tr><td>División</td><td>Tracheophyta.</td></tr>
+  <tr><td>Clase</td><td>Magnoliopsida.</td></tr>
+  <tr><td>Orden</td><td>Asterales.</td></tr>
+  <tr><td>Familia</td><td>Asteraceae (Compositae).</td></tr>
+  <tr><td>Género</td><td>Brickellia.</td></tr>
+  <tr><td>Especie</td><td>veronicifolia.</td></tr>
+  <tr><td>Autoridad botánica</td><td>(Kunth) A.Gray.</td></tr>
+  <tr><td>Contexto del proyecto</td><td>Santiago Yeche, Estado de México.</td></tr>
+ </table>
+ </div>
+
+ <div class="warning">
+  <strong>Identificación:</strong>
+  el nombre común puede cambiar de una región a otra.
+  Para asegurar que un ejemplar sea Brickellia veronicifolia,
+  debe compararse con material botánico identificado
+  por especialistas o un herbario.
+ </div>
+</section>
+
+<!-- CARACTERÍSTICAS -->
+
+<section id="botanica">
+ <div class="center">
+  <h2 class="title">Características botánicas</h2>
+  <div class="line"></div>
+  <p class="description">
+   Elementos morfológicos que deben observarse
+   durante la identificación de la planta.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=700" alt="Planta y hojas">
+   <h3>Hojas</h3>
+   <p>
+    Se estudian las hojas por su forma, disposición,
+    margen, textura, tamaño y características del
+    follaje. Las hojas también son una de las partes
+    relacionadas con los usos tradicionales reportados.
+   </p>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700" alt="Flores">
+   <h3>Flores</h3>
+   <p>
+    En la familia Asteraceae las flores se organizan
+    en inflorescencias llamadas capítulos.
+    La forma de las flores y sus estructuras reproductivas
+    ayudan a distinguir especies.
+   </p>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Vegetación natural">
+   <h3>Tallos y crecimiento</h3>
+   <p>
+    Se deben registrar el porte, la ramificación,
+    el aspecto de los tallos y la forma de crecimiento
+    del ejemplar observado.
+   </p>
+  </div>
+
+  <div class="card">
+   <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Paisaje natural">
+   <h3>Hábitat</h3>
+   <p>
+    El lugar donde crece una especie aporta información
+    sobre sus condiciones ambientales. La localidad,
+    altitud, suelo y vegetación acompañante deben
+    documentarse para cada ejemplar.
+   </p>
+  </div>
+ </div>
+
+ <div class="note">
+  <strong>Registro morfológico:</strong>
+  las fotografías de esta sección son ilustrativas,
+  no fotografías verificadas de Brickellia veronicifolia.
+  No deben utilizarse como prueba para identificar
+  la especie.
+ </div>
+</section>
+
+<!-- IMPORTANCIA -->
+
+<section class="dark-section">
+ <div class="center">
+  <h2 class="title">Importancia del pestón</h2>
+  <div class="line"></div>
+  <p class="description">
+   Su estudio integra tres dimensiones fundamentales:
+   conocimiento comunitario, investigación científica
+   y conservación de la biodiversidad.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>🌿 Cultural</h3>
+   <p>
+    Conservación de los conocimientos tradicionales
+    transmitidos entre generaciones.
+   </p>
+  </div>
+  <div class="card">
+   <h3>🔬 Científica</h3>
+   <p>
+    Investigación de sus características botánicas
+    y de los compuestos presentes en la especie.
+   </p>
+  </div>
+  <div class="card">
+   <h3>🌎 Ambiental</h3>
+   <p>
+    Reconocimiento de la biodiversidad y promoción
+    del cuidado responsable de las plantas.
+   </p>
+  </div>
+ </div>
+</section>
+
+<!-- USOS MEDICINALES -->
+
+<section id="usos">
+ <div class="center">
+  <h2 class="title">Usos medicinales tradicionales</h2>
+  <div class="line"></div>
+  <p class="description">
+   Los siguientes usos corresponden a conocimientos
+   etnobotánicos atribuidos a la especie.
+   No equivalen a tratamientos médicos demostrados.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Molestias digestivas</h3>
+   <p>
+    Se ha reportado su utilización tradicional
+    para atender molestias relacionadas con
+    el aparato digestivo.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Dolor de estómago</h3>
+   <p>
+    En la medicina tradicional se menciona
+    para el dolor abdominal y el malestar estomacal.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Cólicos</h3>
+   <p>
+    También se ha registrado el uso tradicional
+    de las hojas en preparaciones relacionadas
+    con molestias abdominales y cólicos menstruales.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Indigestión</h3>
+   <p>
+    Se encuentra dentro de las aplicaciones
+    populares atribuidas a la planta para
+    molestias digestivas.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Inflamación abdominal</h3>
+   <p>
+    Se menciona dentro de los conocimientos
+    tradicionales relacionados con el malestar
+    digestivo y abdominal.
+   </p>
+  </div>
+
+  <div class="card">
+   <span class="tag">USO TRADICIONAL</span>
+   <h3>Apetito y digestión</h3>
+   <p>
+    Algunas referencias etnobotánicas relacionan
+    su uso con la pérdida del apetito y otros
+    trastornos gastrointestinales.
+   </p>
+  </div>
+ </div>
+
+ <div class="warning">
+  <strong>Diferencia entre tradición y evidencia:</strong>
+  estos usos describen prácticas tradicionales,
+  no eficacia clínica. No se ha establecido que
+  el consumo de la especie cure diarrea, cólicos,
+  inflamación, indigestión u otras enfermedades.
+ </div>
+</section>
+
+<!-- PARTES UTILIZADAS -->
+
+<section class="soft">
+ <div class="center">
+  <h2 class="title">Partes vegetales relacionadas con su uso</h2>
+  <div class="line"></div>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Hojas</h3>
+   <p>
+    Son la parte más mencionada en los registros
+    tradicionales de uso digestivo y en preparaciones
+    acuosas populares.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Partes aéreas</h3>
+   <p>
+    El término incluye las estructuras vegetales
+    que crecen sobre el suelo, como hojas, tallos
+    y estructuras reproductivas.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Raíces y tallos</h3>
+   <p>
+    Deben diferenciarse de las hojas al estudiar
+    la composición química, ya que las sustancias
+    vegetales pueden variar entre órganos.
+   </p>
+  </div>
+ </div>
+
+ <p class="small" style="margin-top:20px">
+  La parte utilizada debe documentarse en cada registro
+  etnobotánico. No se debe asumir que todas las partes
+  tienen la misma composición o seguridad.
+ </p>
+</section>
+
+<!-- QUÍMICA -->
+
+<section id="quimica">
+ <div class="center">
+  <h2 class="title">Composición química</h2>
+  <div class="line"></div>
+  <p class="description">
+   Los metabolitos vegetales son sustancias producidas
+   por las plantas que participan en sus procesos
+   biológicos y en su interacción con el ambiente.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <span class="tag">GRUPO QUÍMICO 01</span>
+   <h3>Flavonoides</h3>
+   <p>
+    Son compuestos fenólicos que forman parte
+    del metabolismo secundario vegetal.
+    Algunos flavonoides han mostrado actividad
+    antioxidante en estudios experimentales.
+   </p>
+   <p><strong>Interés científico:</strong> actividad antioxidante y biológica.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag">GRUPO QUÍMICO 02</span>
+   <h3>Terpenoides</h3>
+   <p>
+    Son compuestos derivados de unidades de isopreno.
+    Participan en funciones ecológicas de las plantas
+    y pueden intervenir en sus características químicas.
+   </p>
+   <p><strong>Interés científico:</strong> diversidad estructural y actividad biológica.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag">GRUPO QUÍMICO 03</span>
+   <h3>Compuestos fenólicos</h3>
+   <p>
+    Constituyen una familia amplia de sustancias
+    vegetales. Se estudian por su capacidad de
+    participar en reacciones antioxidantes.
+   </p>
+   <p><strong>Interés científico:</strong> actividad antioxidante experimental.</p>
+  </div>
+
+  <div class="card">
+   <span class="tag">GRUPO QUÍMICO 04</span>
+   <h3>Compuestos volátiles</h3>
+   <p>
+    Son sustancias que pueden liberarse al ambiente.
+    En diferentes plantas se relacionan con aromas,
+    comunicación ecológica y defensa.
+   </p>
+   <p><strong>Interés científico:</strong> caracterización de extractos y metabolitos.</p>
+  </div>
+ </div>
+
+ <div class="box">
+  <h3>¿Qué significa metabolito secundario?</h3>
+  <p>
+   Es una sustancia producida por una planta que
+   no participa directamente en sus procesos básicos
+   de crecimiento y obtención de energía, pero puede
+   desempeñar funciones importantes en su protección,
+   interacción ecológica y adaptación.
+  </p>
+ </div>
+
+ <h3 style="color:#51356f;margin:35px 0 15px">
+  Distribución química: información que debe comprobarse
+ </h3>
+
+ <div class="table-wrap">
+ <table>
+  <tr>
+   <th>Parte vegetal</th>
+   <th>Información química</th>
+   <th>Estado de los datos</th>
+  </tr>
+  <tr>
+   <td>Hojas</td>
+   <td>Se investigan flavonoides, fenoles y otros metabolitos.</td>
+   <td>Sin porcentaje específico verificado.</td>
+  </tr>
+  <tr>
+   <td>Flores</td>
+   <td>Pueden presentar perfiles de metabolitos distintos.</td>
+   <td>Sin concentración específica verificada.</td>
+  </tr>
+  <tr>
+   <td>Tallos</td>
+   <td>Su composición debe analizarse por separado.</td>
+   <td>Sin porcentaje específico verificado.</td>
+  </tr>
+  <tr>
+   <td>Raíces</td>
+   <td>Requieren análisis químico independiente.</td>
+   <td>Sin porcentaje específico verificado.</td>
+  </tr>
+ </table>
+ </div>
+
+ <div class="warning">
+  <strong>Sobre las cantidades químicas:</strong>
+  no contamos con resultados analíticos verificables
+  que permitan asignar porcentajes exactos de flavonoides,
+  terpenoides o fenoles a cada parte del pestón.
+  No sería correcto inventar miligramos o concentraciones.
+  La composición puede variar por localidad, temporada,
+  órgano vegetal y método de extracción.
+ </div>
+</section>
+
+<!-- PROPIEDADES -->
+
+<section class="soft">
+ <div class="center">
+  <h2 class="title">Propiedades biológicas investigadas</h2>
+  <div class="line"></div>
+  <p class="description">
+   Son líneas de investigación relacionadas con
+   compuestos vegetales y posibles efectos biológicos.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Actividad antioxidante</h3>
+   <p>
+    Se relaciona con la capacidad de determinadas
+    sustancias para intervenir en reacciones de
+    oxidación. Es un campo de investigación de
+    los compuestos fenólicos y flavonoides.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Actividad antiinflamatoria</h3>
+   <p>
+    Investiga la posible participación de extractos
+    y moléculas vegetales en procesos biológicos
+    relacionados con la inflamación.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Actividad gastroprotectora</h3>
+   <p>
+    Analiza posibles efectos relacionados con
+    mecanismos de protección gastrointestinal.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Actividad antimicrobiana</h3>
+   <p>
+    Investiga la posible interacción de sustancias
+    vegetales con microorganismos en condiciones
+    experimentales.
+   </p>
+  </div>
+ </div>
+
+ <div class="note">
+  <strong>Interpretación científica:</strong>
+  estos campos no deben confundirse con propiedades
+  clínicas demostradas de Brickellia veronicifolia.
+  Un resultado experimental no permite asegurar
+  que una infusión o preparación produzca el mismo
+  efecto en una persona.
+ </div>
+</section>
+
+<!-- PREPARACIONES -->
+
+<section id="preparaciones">
+ <div class="center">
+  <h2 class="title">Preparaciones tradicionales</h2>
+  <div class="line"></div>
+  <p class="description">
+   Formas de preparación mencionadas en el contexto
+   de la medicina tradicional.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Tisana o infusión</h3>
+   <p>
+    Es una preparación acuosa tradicional utilizada
+    para extraer sustancias solubles del material vegetal.
+    En los registros etnobotánicos se mencionan las
+    hojas como parte empleada.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Jarabe</h3>
+   <p>
+    Es una forma líquida tradicional que puede combinar
+    extractos vegetales con una base dulce. Su elaboración
+    requiere control higiénico y conocimiento de conservación.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Tintura</h3>
+   <p>
+    Es un tipo de extracto vegetal obtenido mediante
+    un disolvente. Su composición depende de la planta,
+    el disolvente y las condiciones de extracción.
+   </p>
+  </div>
+ </div>
+
+ <div class="warning">
+  <strong>Seguridad:</strong>
+  esta sección documenta categorías de preparación,
+  no proporciona recetas ni instrucciones de consumo.
+  No hay una dosis humana segura establecida para
+  Brickellia veronicifolia.
+ </div>
+
+ <h3 style="color:#51356f;margin:35px 0 15px">Registro de cantidades del proyecto</h3>
+
+ <div class="box">
+  <h3>Dato etnobotánico previamente registrado</h3>
+  <p>
+   En la investigación previa se consignó una referencia
+   tradicional de aproximadamente 6–8 gramos de material
+   vegetal por litro de agua, asociada a una preparación
+   acuosa y a un calentamiento cercano a cinco minutos.
+  </p>
+  <p>
+   Este dato se conserva únicamente como antecedente
+   documental del proyecto. No es una recomendación,
+   receta ni dosis médica validada.
+  </p>
+  <p>
+   No se ha establecido su seguridad, eficacia ni
+   equivalencia entre plantas frescas y secas.
+  </p>
+ </div>
+</section>
+
+<!-- CONSERVACIÓN -->
+
+<section class="soft">
+ <div class="center">
+  <h2 class="title">Conservación y almacenamiento</h2>
+  <div class="line"></div>
+  <p class="description">
+   El cuidado del material vegetal es importante
+   para evitar su deterioro y conservar muestras
+   destinadas a observación e investigación.
+  </p>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Identificación</h3>
+   <p>
+    Registrar nombre común, nombre científico,
+    lugar de observación y fecha de recolección.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Humedad</h3>
+   <p>
+    La humedad excesiva favorece el deterioro
+    y la aparición de moho en el material vegetal.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Temperatura</h3>
+   <p>
+    Para muestras frescas destinadas a observación,
+    se debe evitar el calor excesivo y seguir
+    las condiciones de conservación apropiadas.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Luz</h3>
+   <p>
+    La exposición intensa a la luz puede alterar
+    algunos componentes vegetales.
+   </p>
+  </div>
+ </div>
+
+ <div class="note">
+  En el registro de conservación del proyecto se
+  contempló mantener muestras frescas en recipientes
+  limpios y cerrados, refrigeradas y evitando humedad
+  acumulada. Las muestras con moho o deterioro deben
+  descartarse y no utilizarse.
+ </div>
+</section>
+
+<!-- PRECAUCIONES -->
+
+<section id="precauciones">
+ <div class="center">
+  <h2 class="title">Precauciones</h2>
+  <div class="line"></div>
+ </div>
+
+ <div class="grid">
+  <div class="card">
+   <h3>Reacciones alérgicas</h3>
+   <p>
+    Los componentes vegetales pueden provocar
+    reacciones en personas sensibles.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Irritación digestiva</h3>
+   <p>
+    No se debe asumir que una planta utilizada
+    tradicionalmente es inocua o que no puede
+    producir molestias.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Embarazo y lactancia</h3>
+   <p>
+    No existe información clínica suficiente
+    para establecer su seguridad en estas etapas.
+   </p>
+  </div>
+
+  <div class="card">
+   <h3>Tratamientos médicos</h3>
+   <p>
+    No debe sustituir medicamentos ni tratamientos
+    prescritos por profesionales de salud.
+   </p>
+  </div>
+ </div>
+
+ <div class="warning">
+  La identificación incorrecta de una planta puede
+  ocasionar riesgos. La información de esta página
+  es educativa y no constituye una indicación
+  para consumirla o tratar enfermedades.
+ </div>
+</section>
+
+<!-- CUESTIONARIO -->
+
+<section class="soft" id="cuestionario">
+ <div class="center">
+  <h2 class="title">Cuestionario de investigación</h2>
+  <div class="line"></div>
+  <p class="description">
+   Preguntas de análisis sobre la identificación,
+   los usos tradicionales y la regulación de los
+   productos elaborados a partir de plantas medicinales.
+  </p>
+ </div>
+
+ <input type="search" id="searchQuestion"
+ placeholder="Buscar una pregunta..."
+ oninput="filterQuestions()">
+
+ <div id="questions">
+
+  <div class="faq">
+   <button onclick="toggle(this)">1. ¿Qué es el pestón?</button>
+   <div class="answer">
+    Es el nombre común utilizado en nuestro proyecto
+    para Brickellia veronicifolia, una especie de la
+    familia Asteraceae.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">2. ¿Cómo se identifica científicamente?</button>
+   <div class="answer">
+    Mediante su clasificación botánica y la observación
+    de características morfológicas, comparadas con
+    ejemplares de referencia identificados.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">3. ¿Qué usos medicinales tradicionales se le atribuyen?</button>
+   <div class="answer">
+    Se mencionan usos relacionados con dolor de estómago,
+    molestias digestivas, cólicos e indigestión. Son
+    antecedentes etnobotánicos y no pruebas clínicas.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">4. ¿Qué partes se utilizan tradicionalmente?</button>
+   <div class="answer">
+    Las hojas y partes aéreas aparecen en los registros
+    de uso tradicional. Cada parte debe identificarse
+    y documentarse por separado.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">5. ¿Qué compuestos químicos se investigan?</button>
+   <div class="answer">
+    Entre los grupos de interés se encuentran los
+    flavonoides, terpenoides, compuestos fenólicos
+    y sustancias volátiles. No contamos con porcentajes
+    específicos verificados para cada órgano vegetal.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">6. ¿Qué diferencia existe entre remedio tradicional y medicamento?</button>
+   <div class="answer">
+    Un remedio tradicional se relaciona con prácticas
+    transmitidas culturalmente. Un medicamento está
+    sujeto a requisitos sanitarios, de calidad,
+    seguridad y eficacia según su categoría.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">7. ¿Qué es un remedio herbolario?</button>
+   <div class="answer">
+    Es una categoría regulatoria mexicana para
+    determinados productos elaborados con material
+    vegetal o sus derivados, conforme a las
+    disposiciones sanitarias aplicables. No equivale
+    a que cualquier preparación casera esté autorizada.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">8. ¿Un suplemento alimenticio puede anunciarse como cura?</button>
+   <div class="answer">
+    No. Los suplementos alimenticios no deben
+    presentarse como productos destinados a
+    diagnosticar, tratar o curar enfermedades.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">9. ¿Qué instituciones intervienen en la regulación sanitaria?</button>
+   <div class="answer">
+    La Secretaría de Salud y COFEPRIS tienen
+    atribuciones en materia de regulación y vigilancia
+    sanitaria, de acuerdo con la legislación aplicable.
+   </div>
+  </div>
+
+  <div class="faq">
+   <button onclick="toggle(this)">10. ¿Por qué es importante investigar antes de comercializar una planta?</button>
+   <div class="answer">
+    Porque se deben verificar la identidad de la especie,
+    calidad del material, seguridad, evidencia de sus
+    propiedades, categoría del producto y requisitos
+    regulatorios correspondientes.
+   </div>
+  </div>
+
+ </div>
+
+ <div class="note">
+  <strong>Marco regulatorio para estudiar:</strong>
+  Ley General de Salud, Reglamento de Insumos para la Salud,
+  disposiciones sobre remedios herbolarios y suplementos
+  alimenticios, así como normas oficiales mexicanas
+  aplicables a fabricación, etiquetado y calidad.
+ </div>
+</section>
+
+<!-- CONCLUSIONES -->
+
+<section>
+ <div class="center">
+  <h2 class="title">Conclusiones</h2>
+  <div class="line"></div>
+ </div>
+
+ <div class="box">
+  <p>
+   El estudio del pestón permite reconocer el valor
+   de las plantas medicinales dentro de la cultura
+   y los conocimientos tradicionales de Santiago Yeche.
+  </p>
+  <br>
+  <p>
+   La identificación de Brickellia veronicifolia
+   proporciona una base para investigar sus características
+   botánicas y los grupos de compuestos químicos
+   presentes en las plantas.
+  </p>
+  <br>
+  <p>
+   Los usos tradicionales deben conservarse y documentarse
+   sin confundirlos con resultados clínicos comprobados.
+   La investigación científica es necesaria para conocer
+   su composición, seguridad y posibles aplicaciones.
+  </p>
+  <br>
+  <p>
+   Finalmente, proteger la biodiversidad y reconocer
+   el conocimiento comunitario permite conservar
+   una parte importante de nuestra identidad cultural.
+  </p>
+ </div>
+</section>
+
+<!-- GALERÍA -->
+
+<section class="soft gallery">
+ <div class="center">
+  <h2 class="title">Galería botánica</h2>
+  <div class="line"></div>
+  <p class="description">
+   Registro visual de la naturaleza y de los elementos
+   que se estudian en la investigación botánica.
+  </p>
+ </div>
+
+ <div class="grid">
+  <figure>
+   <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Paisaje vegetal">
+   <figcaption>Entorno natural.</figcaption>
+  </figure>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800" alt="Flores">
+   <figcaption>Estructuras florales.</figcaption>
+  </figure>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=800" alt="Hojas">
+   <figcaption>Observación de hojas.</figcaption>
+  </figure>
+  <figure>
+   <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Bosque">
+   <figcaption>Conservación vegetal.</figcaption>
+  </figure>
+ </div>
+
+ <div class="warning">
+  Las imágenes son ilustrativas y no representan
+  necesariamente ejemplares de pestón. Para completar
+  la galería científica se deben incorporar fotografías
+  propias de la planta identificada.
+ </div>
+</section>
+
+<!-- FUENTES -->
+
+<section id="fuentes">
+ <div class="center">
+  <h2 class="title">Fuentes de consulta</h2>
+  <div class="line"></div>
+  <p class="description">
+   Instituciones y bases de datos para respaldar
+   la identificación botánica y ampliar la investigación.
+  </p>
+ </div>
+
+ <div class="source">
+  <h3>1. Herbario Nacional de México (MEXU) – UNAM</h3>
+  <p>
+   Registros de ejemplares de Brickellia veronicifolia
+   y datos de clasificación botánica.
+  </p>
+  <a href="https://datosabiertos.unam.mx/IBUNAM:MEXU:607381" target="_blank">
+   Consultar ejemplar MEXU 607381 →
+  </a>
+ </div>
+
+ <div class="source">
+  <h3>2. Instituto de Biología – UNAM</h3>
+  <p>Investigación y colecciones botánicas.</p>
+  <a href="https://www.ib.unam.mx/" target="_blank">Consultar UNAM →</a>
+ </div>
+
+ <div class="source">
+  <h3>3. Portal de Datos Abiertos – UNAM</h3>
+  <p>Información de colecciones científicas y ejemplares vegetales.</p>
+  <a href="https://datosabiertos.unam.mx/" target="_blank">Consultar portal →</a>
+ </div>
+
+ <div class="source">
+  <h3>4. eFloraMex</h3>
+  <p>Información taxonómica de la flora mexicana.</p>
+  <a href="https://efloramex.ib.unam.mx/" target="_blank">Consultar eFloraMex →</a>
+ </div>
+
+ <div class="source">
+  <h3>5. Royal Botanic Gardens, Kew</h3>
+  <p>Base de datos de nombres y recursos taxonómicos botánicos.</p>
+  <a href="https://www.kew.org/science" target="_blank">Consultar Kew →</a>
+ </div>
+
+ <div class="source">
+  <h3>6. Atlas de las Plantas de la Medicina Tradicional Mexicana</h3>
+  <p>Información sobre prácticas y conocimientos tradicionales.</p>
+  <a href="https://www.medicinatradicionalmexicana.unam.mx/" target="_blank">Consultar Atlas →</a>
+ </div>
+
+ <div class="source">
+  <h3>7. Comisión Federal para la Protección contra Riesgos Sanitarios</h3>
+  <p>Información y disposiciones sanitarias aplicables.</p>
+  <a href="https://www.gob.mx/cofepris" target="_blank">Consultar COFEPRIS →</a>
+ </div>
+
+ <div class="source">
+  <h3>8. Diario Oficial de la Federación</h3>
+  <p>Consulta de leyes, reglamentos y normas oficiales mexicanas.</p>
+  <a href="https://www.dof.gob.mx/" target="_blank">Consultar DOF →</a>
+ </div>
+
+ <div class="warning">
+  Las fuentes taxonómicas respaldan la identificación
+  y los registros de herbario, pero no demuestran
+  por sí solas las propiedades medicinales o químicas.
+  Para confirmar estas últimas se requieren artículos
+  científicos específicos de la especie y sus extractos.
+ </div>
+</section>
+
+<footer>
+ <h2 style="font-family:'Playfair Display',serif;font-size:38px;letter-spacing:5px">
+  PESTÓN
+ </h2>
+ <p>Investigación botánica, química y etnobotánica.</p>
+ <p>Santiago Yeche · Estado de México</p>
+ <p style="margin-top:20px">Proyecto educativo · 2026</p>
+ <p>Conocimiento tradicional y ciencia.</p>
+</footer>
+
+<script>
+function toggle(button){
+ const item=button.parentElement;
+ item.classList.toggle('active');
+}
+
+function filterQuestions(){
+ const value=document.getElementById('searchQuestion').value.toLowerCase();
+ document.querySelectorAll('.faq').forEach(item=>{
+  item.style.display=item.innerText.toLowerCase().includes(value)
+   ? 'block':'none';
+ });
+}
+</script>
+
+</body>
+</html>
